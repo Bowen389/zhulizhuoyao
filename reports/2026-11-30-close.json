@@ -1,0 +1,97 @@
+{
+  "date": "2026-11-30",
+  "stage": "close",
+  "candidates": [
+    {
+      "code": "000607",
+      "name": "华媒控股",
+      "turnover": 5.9,
+      "volume_lots": 522038.0,
+      "float_cap": 3309190033.898305
+    },
+    {
+      "code": "000712",
+      "name": "锦龙股份",
+      "turnover": 8.24,
+      "volume_lots": 737672.0,
+      "float_cap": 7170816407.76699
+    },
+    {
+      "code": "002119",
+      "name": "康强电子",
+      "turnover": 14.35,
+      "volume_lots": 538538.0,
+      "float_cap": 7479485951.219512
+    },
+    {
+      "code": "002196",
+      "name": "方正电机",
+      "turnover": 10.36,
+      "volume_lots": 507810.0,
+      "float_cap": 4602640830.11583
+    },
+    {
+      "code": "002298",
+      "name": "中电鑫龙",
+      "turnover": 9.95,
+      "volume_lots": 661926.0,
+      "float_cap": 5681254311.557789
+    },
+    {
+      "code": "002443",
+      "name": "金洲管道",
+      "turnover": 6.72,
+      "volume_lots": 349700.0,
+      "float_cap": 5276723214.285714
+    },
+    {
+      "code": "002713",
+      "name": "东易日盛",
+      "turnover": 9.54,
+      "volume_lots": 500175.0,
+      "float_cap": 4383084905.660377
+    },
+    {
+      "code": "002728",
+      "name": "特一药业",
+      "turnover": 9.71,
+      "volume_lots": 486704.0,
+      "float_cap": 4445998434.6035
+    },
+    {
+      "code": "003032",
+      "name": "传智教育",
+      "turnover": 13.87,
+      "volume_lots": 394709.0,
+      "float_cap": 2803088428.262437
+    },
+    {
+      "code": "600229",
+      "name": "城市传媒",
+      "turnover": 11.59,
+      "volume_lots": 766082.0,
+      "float_cap": 3952692286.45384
+    },
+    {
+      "code": "600257",
+      "name": "大湖股份",
+      "turnover": 8.31,
+      "volume_lots": 399969.0,
+      "float_cap": 2218841263.537906
+    },
+    {
+      "code": "600628",
+      "name": "新世界",
+      "turnover": 8.62,
+      "volume_lots": 557566.0,
+      "float_cap": 4223788839.907193
+    },
+    {
+      "code": "603598",
+      "name": "引力传媒",
+      "turnover": 14.44,
+      "volume_lots": 390116.0,
+      "float_cap": 5416776869.806094
+    }
+  ]
+}
