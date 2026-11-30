@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-30",
+  "signal_date": "2026-11-27",
+  "stage": "open",
+  "candidates": [
+    {
+      "code": "000756",
+      "name": "新华制药",
+      "turnover": 6.49,
+      "volume_lots": 323979.0,
+      "float_cap": 6160093775.038521,
+      "opening_gap": -0.015397082658022643
+    },
+    {
+      "code": "002038",
+      "name": "双鹭药业",
+      "turnover": 7.67,
+      "volume_lots": 653960.0,
+      "float_cap": 4254576792.698827,
+      "opening_gap": -0.012024048096192508
+    },
+    {
+      "code": "600223",
+      "name": "福瑞达",
+      "turnover": 5.06,
+      "volume_lots": 514533.0,
+      "float_cap": 5511400909.09091,
+      "opening_gap": -0.011070110701106972
+    }
+  ]
+}
