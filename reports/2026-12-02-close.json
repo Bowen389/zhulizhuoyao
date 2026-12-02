@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-02",
+  "stage": "close",
+  "candidates": [
+    {
+      "code": "000409",
+      "name": "云鼎科技",
+      "turnover": 6.06,
+      "volume_lots": 358145.0,
+      "float_cap": 5732683993.399339
+    },
+    {
+      "code": "000417",
+      "name": "合百集团",
+      "turnover": 5.1,
+      "volume_lots": 397590.0,
+      "float_cap": 4490428235.294118
+    },
+    {
+      "code": "000504",
+      "name": "南华生物",
+      "turnover": 12.55,
+      "volume_lots": 413038.0,
+      "float_cap": 2451898884.462151
+    },
+    {
+      "code": "000518",
+      "name": "四环生物",
+      "turnover": 5.29,
+      "volume_lots": 544789.0,
+      "float_cap": 3027749829.867675
+    },
+    {
+      "code": "002105",
+      "name": "信隆健康",
+      "turnover": 13.37,
+      "volume_lots": 487441.0,
+      "float_cap": 1877577524.308153
+    },
+    {
+      "code": "002115",
+      "name": "三维通信",
+      "turnover": 5.14,
+      "volume_lots": 383912.0,
+      "float_cap": 6251640933.852139
+    },
+    {
+      "code": "002166",
+      "name": "莱茵生物",
+      "turnover": 5.75,
+      "volume_lots": 424817.0,
+      "float_cap": 4624964208.695652
+    },
+    {
+      "code": "002316",
+      "name": "亚联发展",
+      "turnover": 13.23,
+      "volume_lots": 450795.0,
+      "float_cap": 1308429931.972789
+    },
+    {
+      "code": "002329",
+      "name": "皇氏集团",
+      "turnover": 7.75,
+      "volume_lots": 504762.0,
+      "float_cap": 2448909832.2580647
+    },
+    {
+      "code": "002398",
+      "name": "垒知集团",
+      "turnover": 5.69,
+      "volume_lots": 341389.0,
+      "float_cap": 2231928084.3585234
+    },
+    {
+      "code": "002457",
+      "name": "青龙管业",
+      "turnover": 11.19,
+      "volume_lots": 373145.0,
+      "float_cap": 3407990974.084004
+    },
+    {
+      "code": "002582",
+      "name": "好想你",
+      "turnover": 9.31,
+      "volume_lots": 320543.0,
+      "float_cap": 3370693845.3276043
+    },
+    {
+      "code": "002702",
+      "name": "海欣食品",
+      "turnover": 7.83,
+      "volume_lots": 359249.0,
+      "float_cap": 2193116500.63857
+    },
+    {
+      "code": "600590",
+      "name": "泰豪科技",
+      "turnover": 7.21,
+      "volume_lots": 608409.0,
+      "float_cap": 5746553800.277391
+    },
+    {
+      "code": "600644",
+      "name": "乐山电力",
+      "turnover": 5.96,
+      "volume_lots": 344680.0,
+      "float_cap": 4395248322.147651
+    },
+    {
+      "code": "600693",
+      "name": "东百集团",
+      "turnover": 7.29,
+      "volume_lots": 633618.0,
+      "float_cap": 7092349629.629629
+    },
+    {
+      "code": "600738",
+      "name": "丽尚国潮",
+      "turnover": 5.69,
+      "volume_lots": 432465.0,
+      "float_cap": 2971771792.6186295
+    },
+    {
+      "code": "600838",
+      "name": "上海九百",
+      "turnover": 14.78,
+      "volume_lots": 592567.0,
+      "float_cap": 3636388829.4993243
+    },
+    {
+      "code": "601789",
+      "name": "宁波建工",
+      "turnover": 5.17,
+      "volume_lots": 562371.0,
+      "float_cap": 4100848491.295938
+    },
+    {
+      "code": "603633",
+      "name": "徕木股份",
+      "turnover": 11.83,
+      "volume_lots": 505040.0,
+      "float_cap": 2604179205.4099746
+    }
+  ]
+}
