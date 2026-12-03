@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-03",
+  "stage": "close",
+  "candidates": [
+    {
+      "code": "000011",
+      "name": "深物业A",
+      "turnover": 7.6,
+      "volume_lots": 400146.0,
+      "float_cap": 3559193368.421053
+    },
+    {
+      "code": "000017",
+      "name": "深中华A",
+      "turnover": 6.96,
+      "volume_lots": 306747.0,
+      "float_cap": 2485708448.275862
+    },
+    {
+      "code": "001318",
+      "name": "阳光乳业",
+      "turnover": 11.81,
+      "volume_lots": 333795.0,
+      "float_cap": 3711031625.740898
+    },
+    {
+      "code": "002274",
+      "name": "华昌化工",
+      "turnover": 5.22,
+      "volume_lots": 490001.0,
+      "float_cap": 4609013237.547893
+    },
+    {
+      "code": "002455",
+      "name": "百川股份",
+      "turnover": 11.15,
+      "volume_lots": 736826.0,
+      "float_cap": 3700650762.3318386
+    },
+    {
+      "code": "600721",
+      "name": "百花医药",
+      "turnover": 9.17,
+      "volume_lots": 352613.0,
+      "float_cap": 3168518124.3184295
+    },
+    {
+      "code": "603636",
+      "name": "南威软件",
+      "turnover": 11.32,
+      "volume_lots": 656712.0,
+      "float_cap": 4641074204.946997
+    },
+    {
+      "code": "603703",
+      "name": "盛洋科技",
+      "turnover": 9.62,
+      "volume_lots": 399032.0,
+      "float_cap": 3758035259.875261
+    }
+  ]
+}
