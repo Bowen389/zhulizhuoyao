@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-04",
+  "signal_date": "2026-12-03",
+  "stage": "open",
+  "candidates": [
+    {
+      "code": "002455",
+      "name": "百川股份",
+      "turnover": 11.15,
+      "volume_lots": 736826.0,
+      "float_cap": 3700650762.3318386,
+      "opening_gap": -0.010714285714285676
+    },
+    {
+      "code": "600721",
+      "name": "百花医药",
+      "turnover": 9.17,
+      "volume_lots": 352613.0,
+      "float_cap": 3168518124.3184295,
+      "opening_gap": 0.003640776699028958
+    },
+    {
+      "code": "603703",
+      "name": "盛洋科技",
+      "turnover": 9.62,
+      "volume_lots": 399032.0,
+      "float_cap": 3758035259.875261,
+      "opening_gap": 0.009933774834437026
+    }
+  ]
+}
