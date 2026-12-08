@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-08",
+  "stage": "close",
+  "candidates": [
+    {
+      "code": "000011",
+      "name": "深物业A",
+      "turnover": 7.52,
+      "volume_lots": 395990.0,
+      "float_cap": 3628153058.5106387
+    },
+    {
+      "code": "002045",
+      "name": "国光电器",
+      "turnover": 6.05,
+      "volume_lots": 339978.0,
+      "float_cap": 5164293917.355372
+    },
+    {
+      "code": "002495",
+      "name": "佳隆股份",
+      "turnover": 5.05,
+      "volume_lots": 350115.0,
+      "float_cap": 1358862178.2178218
+    },
+    {
+      "code": "002702",
+      "name": "海欣食品",
+      "turnover": 11.3,
+      "volume_lots": 518581.0,
+      "float_cap": 2198232734.5132747
+    },
+    {
+      "code": "600721",
+      "name": "百花医药",
+      "turnover": 13.06,
+      "volume_lots": 502323.0,
+      "float_cap": 3173173621.7457886
+    },
+    {
+      "code": "603703",
+      "name": "盛洋科技",
+      "turnover": 7.84,
+      "volume_lots": 325188.0,
+      "float_cap": 3558817653.0612245
+    }
+  ]
+}
