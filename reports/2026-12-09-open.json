@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-09",
+  "signal_date": "2026-12-08",
+  "stage": "open",
+  "candidates": [
+    {
+      "code": "002495",
+      "name": "佳隆股份",
+      "turnover": 5.05,
+      "volume_lots": 350115.0,
+      "float_cap": 1358862178.2178218,
+      "opening_gap": 0.0
+    },
+    {
+      "code": "002702",
+      "name": "海欣食品",
+      "turnover": 11.3,
+      "volume_lots": 518581.0,
+      "float_cap": 2198232734.5132747,
+      "opening_gap": 0.0
+    },
+    {
+      "code": "000011",
+      "name": "深物业A",
+      "turnover": 7.52,
+      "volume_lots": 395990.0,
+      "float_cap": 3628153058.5106387,
+      "opening_gap": 0.0014513788098695635
+    }
+  ]
+}
