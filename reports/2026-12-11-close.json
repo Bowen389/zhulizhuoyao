@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-11",
+  "stage": "close",
+  "candidates": [
+    {
+      "code": "002045",
+      "name": "国光电器",
+      "turnover": 9.4,
+      "volume_lots": 528023.0,
+      "float_cap": 5364488989.361702
+    },
+    {
+      "code": "600865",
+      "name": "百大集团",
+      "turnover": 10.42,
+      "volume_lots": 391884.0,
+      "float_cap": 3678143493.282149
+    }
+  ]
+}
