@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-14",
+  "stage": "close",
+  "candidates": [
+    {
+      "code": "002580",
+      "name": "圣阳股份",
+      "turnover": 9.12,
+      "volume_lots": 412426.0,
+      "float_cap": 6986822039.473684
+    },
+    {
+      "code": "603230",
+      "name": "内蒙新华",
+      "turnover": 8.52,
+      "volume_lots": 301120.0,
+      "float_cap": 3428244131.455399
+    }
+  ]
+}
