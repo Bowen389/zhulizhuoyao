@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-15",
+  "stage": "close",
+  "candidates": [
+    {
+      "code": "002196",
+      "name": "方正电机",
+      "turnover": 9.13,
+      "volume_lots": 447700.0,
+      "float_cap": 4354409638.554217
+    },
+    {
+      "code": "600241",
+      "name": "时代万恒",
+      "turnover": 12.82,
+      "volume_lots": 377238.0,
+      "float_cap": 2236356318.25273
+    }
+  ]
+}
