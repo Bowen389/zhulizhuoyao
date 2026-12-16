@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-16",
+  "signal_date": "2026-12-15",
+  "stage": "open",
+  "candidates": [
+    {
+      "code": "600241",
+      "name": "时代万恒",
+      "turnover": 12.82,
+      "volume_lots": 377238.0,
+      "float_cap": 2236356318.25273,
+      "opening_gap": 0.00657894736842124
+    }
+  ]
+}
