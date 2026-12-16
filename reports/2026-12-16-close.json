@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-16",
+  "stage": "close",
+  "candidates": [
+    {
+      "code": "002728",
+      "name": "特一药业",
+      "turnover": 10.35,
+      "volume_lots": 518773.0,
+      "float_cap": 4305565285.024155
+    },
+    {
+      "code": "603598",
+      "name": "引力传媒",
+      "turnover": 11.47,
+      "volume_lots": 309862.0,
+      "float_cap": 5013983190.932868
+    }
+  ]
+}
