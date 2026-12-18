@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-18",
+  "stage": "close",
+  "candidates": [
+    {
+      "code": "002369",
+      "name": "卓翼科技",
+      "turnover": 13.25,
+      "volume_lots": 750974.0,
+      "float_cap": 3060573283.018868
+    },
+    {
+      "code": "002682",
+      "name": "龙洲股份",
+      "turnover": 5.68,
+      "volume_lots": 319254.0,
+      "float_cap": 2332577640.8450704
+    }
+  ]
+}
