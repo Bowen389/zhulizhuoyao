@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-21",
+  "stage": "close",
+  "candidates": [
+    {
+      "code": "002021",
+      "name": "中捷资源",
+      "turnover": 5.56,
+      "volume_lots": 664677.0,
+      "float_cap": 2713699262.589928
+    },
+    {
+      "code": "002474",
+      "name": "榕基软件",
+      "turnover": 6.17,
+      "volume_lots": 331230.0,
+      "float_cap": 3151248136.142626
+    },
+    {
+      "code": "002842",
+      "name": "翔鹭钨业",
+      "turnover": 12.29,
+      "volume_lots": 329918.0,
+      "float_cap": 6056102587.469486
+    },
+    {
+      "code": "603668",
+      "name": "天马科技",
+      "turnover": 13.41,
+      "volume_lots": 678387.0,
+      "float_cap": 2544583601.7897096
+    }
+  ]
+}
