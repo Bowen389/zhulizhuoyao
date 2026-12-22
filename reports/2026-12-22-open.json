@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-22",
+  "signal_date": "2026-12-21",
+  "stage": "open",
+  "candidates": [
+    {
+      "code": "603668",
+      "name": "天马科技",
+      "turnover": 13.41,
+      "volume_lots": 678387.0,
+      "float_cap": 2544583601.7897096,
+      "opening_gap": 0.0
+    },
+    {
+      "code": "002474",
+      "name": "榕基软件",
+      "turnover": 6.17,
+      "volume_lots": 331230.0,
+      "float_cap": 3151248136.142626,
+      "opening_gap": 0.0017035775127767216
+    }
+  ]
+}
