@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-31",
+  "stage": "close",
+  "candidates": [
+    {
+      "code": "000151",
+      "name": "中成股份",
+      "turnover": 10.4,
+      "volume_lots": 320328.0,
+      "float_cap": 2904512538.4615383
+    },
+    {
+      "code": "605366",
+      "name": "宏柏新材",
+      "turnover": 7.13,
+      "volume_lots": 550951.0,
+      "float_cap": 6483140098.17672
+    }
+  ]
+}
